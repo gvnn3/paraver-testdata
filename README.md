@@ -44,5 +44,4 @@ The test suites refer to these files by name; renaming one means updating
 Copied unchanged (apart from file permissions) from a local `using_paraver`
 directory, which appears to be Paraver training material: MPI traces of the
 NEMO ocean model taken in July 2021, with the cfgs used to analyse them. The
-licence of the traces and cfgs has not been confirmed, which is why this
-repository is private. Confirm it before making the repository public.
+licence of the traces and cfgs has not been confirmed.
